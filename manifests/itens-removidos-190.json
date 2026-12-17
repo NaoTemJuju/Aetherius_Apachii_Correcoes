@@ -1,0 +1,1522 @@
+[
+  {
+    "localFormId": "001da1",
+    "descriptor": "1da1:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_Boots",
+    "nomeOriginal": "DE Silent Mist Boots",
+    "nomePtBr": "Botas Silent Mist",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "001da5",
+    "descriptor": "1da5:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_Cloak",
+    "nomeOriginal": "DE Silent Mist Cloak no Hair",
+    "nomePtBr": "Capa com Cabelo Silent Mist no",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "0048d3",
+    "descriptor": "48d3:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_PantsBeltShirt",
+    "nomeOriginal": "DE Leather Pants Shirt",
+    "nomePtBr": "Calças de Couro com Camisa",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "00795e",
+    "descriptor": "795e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Pirate_HH_Armor",
+    "nomeOriginal": "DE Pirate Armor HighHeels",
+    "nomePtBr": "Armadura de Salto Alto Pirate",
+    "motivo": "pirata_salto_alto"
+  },
+  {
+    "localFormId": "0099b9",
+    "descriptor": "99b9:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_LordBelt",
+    "nomeOriginal": "DE Lord Belt",
+    "nomePtBr": "DE Lord Belt",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "00da7a",
+    "descriptor": "da7a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_RiddlemasterBoots",
+    "nomeOriginal": "DE RiddleMaster Boots",
+    "nomePtBr": "DE RiddleMaster Botas",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "01002e",
+    "descriptor": "1002e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_LordBeltTW2",
+    "nomeOriginal": "DE Lord Belt TW2",
+    "nomePtBr": "DE Lord Belt TW2",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "011b2b",
+    "descriptor": "11b2b:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SonjaArmor",
+    "nomeOriginal": "DE Sonja Armor",
+    "nomePtBr": "DE Sonja Armadura",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "011fe4",
+    "descriptor": "11fe4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_DettlaffCoatBlack",
+    "nomeOriginal": "DE +Dettlaff van der Eretein Coat+",
+    "nomePtBr": "DE +Dettlaff van der Eretein Coat+",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "011fe6",
+    "descriptor": "11fe6:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_DettlaffGlovesBlack",
+    "nomeOriginal": "DE +Dettlaff van der Eretein Gloves+",
+    "nomePtBr": "Luvas Dettlaff van der Eretein",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "011fe8",
+    "descriptor": "11fe8:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_DettlaffBootsBlack",
+    "nomeOriginal": "DE +Dettlaff van der Eretein Boots+",
+    "nomePtBr": "Botas Dettlaff van der Eretein",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "01361d",
+    "descriptor": "1361d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Bloodrayne_Gloves",
+    "nomeOriginal": "DE Bloodrayne Gloves",
+    "nomePtBr": "DE Bloodrayne Luvas",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "013b81",
+    "descriptor": "13b81:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BloodrayneArmor",
+    "nomeOriginal": "DE Bloodrayne Armor",
+    "nomePtBr": "DE Bloodrayne Armadura",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "013b83",
+    "descriptor": "13b83:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Bloodrayne_Armlets",
+    "nomeOriginal": "DE Bloodrayne Armlets",
+    "nomePtBr": "DE Bloodrayne Armlets",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "013b85",
+    "descriptor": "13b85:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Bloodrayne_Blades",
+    "nomeOriginal": "DE Bloodrayne Blades",
+    "nomePtBr": "DE Bloodrayne Blades",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "0140e9",
+    "descriptor": "140e9:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Bloodrayne_LeatherGloves",
+    "nomeOriginal": "DE Rayne Leather Gloves",
+    "nomePtBr": "Luvas de Couro Rayne",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "01464f",
+    "descriptor": "1464f:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BloodrayneLeatherBoots",
+    "nomeOriginal": "DE Rayne Leather Boots",
+    "nomePtBr": "Botas de Couro Rayne",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "014651",
+    "descriptor": "14651:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BloodrayneArmorLNoBoots",
+    "nomeOriginal": "DE Rayne Leather Armor",
+    "nomePtBr": "Armadura de Couro Rayne",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "014653",
+    "descriptor": "14653:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Bloodrayne_Fur",
+    "nomeOriginal": "DE Rayne FurCape",
+    "nomePtBr": "DE Rayne FurCape",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "015bde",
+    "descriptor": "15bde:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_HuntressBoots",
+    "nomeOriginal": "DE Huntress Boots",
+    "nomePtBr": "DE Botas de Caçadora",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "015be2",
+    "descriptor": "15be2:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_HuntressGauntlets",
+    "nomeOriginal": "DE Huntress Gauntlets",
+    "nomePtBr": "Manoplas de Caçadora",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "0171c4",
+    "descriptor": "171c4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Isisha_armor",
+    "nomeOriginal": "DE Isisha Fur Armor",
+    "nomePtBr": "Armadura de Pele Isisha",
+    "motivo": "conjunto_isisha_peito_bota_luva"
+  },
+  {
+    "localFormId": "0171c6",
+    "descriptor": "171c6:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_IsishaBoots",
+    "nomeOriginal": "DE Isisha Fur Boots",
+    "nomePtBr": "Botas de Pele Isisha",
+    "motivo": "conjunto_isisha_peito_bota_luva"
+  },
+  {
+    "localFormId": "0171c8",
+    "descriptor": "171c8:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_IsishaGloves",
+    "nomeOriginal": "DE Isisha Gloves",
+    "nomePtBr": "DE Isisha Luvas",
+    "motivo": "conjunto_isisha_peito_bota_luva"
+  },
+  {
+    "localFormId": "018707",
+    "descriptor": "18707:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SMhoodBrown",
+    "nomeOriginal": "DE SM Hood Brown Leather",
+    "nomePtBr": "Capuz Marrom de Couro SM",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "0191d5",
+    "descriptor": "191d5:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SMhoodBlack",
+    "nomeOriginal": "DE SM Hood Black Leather",
+    "nomePtBr": "Capuz Preto de Couro SM",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "01cd3d",
+    "descriptor": "1cd3d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_Cloak_RedBraidHair",
+    "nomeOriginal": "DE Silent Mist Cloak Red Hair",
+    "nomePtBr": "Capa Vermelha com Cabelo Silent Mist",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "01cd3f",
+    "descriptor": "1cd3f:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_Cloak_BlackBraidHair",
+    "nomeOriginal": "DE Silent Mist Cloak Black Hair",
+    "nomePtBr": "Capa Preta com Cabelo Silent Mist",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "01cd41",
+    "descriptor": "1cd41:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_Cloak_WhiteBraidHair",
+    "nomeOriginal": "DE Silent Mist Cloak White Hair",
+    "nomePtBr": "Capa Branca com Cabelo Silent Mist",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "01f4a4",
+    "descriptor": "1f4a4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Fashion_Nilfgaardian_BootsArmor",
+    "nomeOriginal": "DE *Fashion Nilfgaardian Boots*",
+    "nomePtBr": "Botas Fashion Nilfgaardian",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "01f4a5",
+    "descriptor": "1f4a5:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Fashion_Beauclair_BootsArmor",
+    "nomeOriginal": "DE *Fashion Beauclair Boots*",
+    "nomePtBr": "Botas Fashion Beauclair",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "01fa2d",
+    "descriptor": "1fa2d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_AvallachBootsNEArmor",
+    "nomeOriginal": "DE Avallach Boots",
+    "nomePtBr": "DE Avallach Botas",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "01fa2f",
+    "descriptor": "1fa2f:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_GeelsBootsArmor",
+    "nomeOriginal": "DE Geels Boots Armor",
+    "nomePtBr": "Botas Geels (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "01fa31",
+    "descriptor": "1fa31:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_NightshadeBootsAltNEArmor",
+    "nomeOriginal": "DE Nightshade Boots Alt",
+    "nomePtBr": "Botas Alternativas Nightshade",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "01fa33",
+    "descriptor": "1fa33:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SpellmongerBootsNEArmor",
+    "nomeOriginal": "DE Spellmonger Boots",
+    "nomePtBr": "DE Spellmonger Botas",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "021e85",
+    "descriptor": "21e85:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_FrejaBracers",
+    "nomeOriginal": "DE Freja Bracers",
+    "nomePtBr": "Braceletes Freja",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "021e87",
+    "descriptor": "21e87:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_FrejaBoots",
+    "nomeOriginal": "DE Freja Boots",
+    "nomePtBr": "DE Freja Botas",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "0223f6",
+    "descriptor": "223f6:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_FrejaHelmet",
+    "nomeOriginal": "DE Freja Helmet",
+    "nomePtBr": "Capacete DE Freja",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "022963",
+    "descriptor": "22963:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_Cloak_BlondBraidHair",
+    "nomeOriginal": "DE Silent Mist Cloak Blonde Hair",
+    "nomePtBr": "Capa com Cabelo Silent Mist Blonde",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "022b4d",
+    "descriptor": "22b4d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Hermos_GlovesArmor",
+    "nomeOriginal": "DE Hermos Armor Gloves",
+    "nomePtBr": "Luvas Hermos",
+    "motivo": "conjunto_hermos"
+  },
+  {
+    "localFormId": "022b4f",
+    "descriptor": "22b4f:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Hermos_Shoes_Armor",
+    "nomeOriginal": "DE Hermos Armor Shoes",
+    "nomePtBr": "Sapatos Hermos",
+    "motivo": "conjunto_hermos"
+  },
+  {
+    "localFormId": "022b50",
+    "descriptor": "22b50:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_HermosArmor",
+    "nomeOriginal": "DE Hermos Armor",
+    "nomePtBr": "DE Hermos Armadura",
+    "motivo": "conjunto_hermos"
+  },
+  {
+    "localFormId": "022b51",
+    "descriptor": "22b51:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_HermosHair_Black_Armor",
+    "nomeOriginal": "DE Hermos Armor Hair Black",
+    "nomePtBr": "Cabelo Preto Hermos",
+    "motivo": "conjunto_hermos"
+  },
+  {
+    "localFormId": "022b52",
+    "descriptor": "22b52:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_HermosHair_Blonde_Armor",
+    "nomeOriginal": "DE Hermos Armor Hair Blonde",
+    "nomePtBr": "Cabelo Hermos Blonde",
+    "motivo": "conjunto_hermos"
+  },
+  {
+    "localFormId": "022b53",
+    "descriptor": "22b53:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_HermosHair_white_Armor",
+    "nomeOriginal": "DE Hermos Armor Hair White",
+    "nomePtBr": "Cabelo Branco Hermos",
+    "motivo": "conjunto_hermos"
+  },
+  {
+    "localFormId": "022b54",
+    "descriptor": "22b54:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_HermosHairRed_Armor",
+    "nomeOriginal": "DE Hermos Armor Hair Red",
+    "nomePtBr": "Cabelo Vermelho Hermos",
+    "motivo": "conjunto_hermos"
+  },
+  {
+    "localFormId": "023998",
+    "descriptor": "23998:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BloddrayneHairHelmet",
+    "nomeOriginal": "DE Bloodrayne Hair Helmet",
+    "nomePtBr": "Cabelo com Elmo Bloodrayne",
+    "motivo": "conjunto_bloodrayne"
+  },
+  {
+    "localFormId": "024469",
+    "descriptor": "24469:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Robin_Gloves",
+    "nomeOriginal": "DE Robin Gloves",
+    "nomePtBr": "DE Robin Luvas",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "027514",
+    "descriptor": "27514:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BearClawFur",
+    "nomeOriginal": "DE Bear Claw Furcape",
+    "nomePtBr": "Capa de Pele Bear Claw",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "028d32",
+    "descriptor": "28d32:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightArmor",
+    "nomeOriginal": "DE Black Knight Armor",
+    "nomePtBr": "Armadura Preta Knight",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d34",
+    "descriptor": "28d34:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightBoots",
+    "nomeOriginal": "DE BlackKnight Boots",
+    "nomePtBr": "DE BlackKnight Botas",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d35",
+    "descriptor": "28d35:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightArmorNE",
+    "nomeOriginal": "DE Black Knight Armor",
+    "nomePtBr": "Armadura Preta Knight",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d36",
+    "descriptor": "28d36:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightBootsNE",
+    "nomeOriginal": "DE BlackKnight Boots",
+    "nomePtBr": "DE BlackKnight Botas",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d38",
+    "descriptor": "28d38:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightGauntlets",
+    "nomeOriginal": "DE BlackKnight Gauntlets",
+    "nomePtBr": "Manoplas BlackKnight",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d39",
+    "descriptor": "28d39:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightGauntletsNE",
+    "nomeOriginal": "DE BlackKnight Gauntlets",
+    "nomePtBr": "Manoplas BlackKnight",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d3b",
+    "descriptor": "28d3b:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightGreaves",
+    "nomeOriginal": "DE BlackKnight Greaves",
+    "nomePtBr": "DE BlackKnight Saudações",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d3d",
+    "descriptor": "28d3d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightPauldron",
+    "nomeOriginal": "DE Black Knight Pauldron",
+    "nomePtBr": "DE Black Knight Pauldron",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d3e",
+    "descriptor": "28d3e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightPauldronNE",
+    "nomeOriginal": "DE Black Knight Pauldron",
+    "nomePtBr": "DE Black Knight Pauldron",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "028d43",
+    "descriptor": "28d43:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightGreavesNE",
+    "nomeOriginal": "DE BlackKnight Greaves",
+    "nomePtBr": "DE BlackKnight Saudações",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "0292b4",
+    "descriptor": "292b4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnighHelmetOpen",
+    "nomeOriginal": "DE Black Knigh Helmet Open",
+    "nomePtBr": "Elmo Preto Aberto Knigh",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "0292b5",
+    "descriptor": "292b5:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnighHelmetOpenNE",
+    "nomeOriginal": "DE Black Knigh Helmet Open",
+    "nomePtBr": "Elmo Preto Aberto Knigh",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "02981e",
+    "descriptor": "2981e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnighHelmetClosed",
+    "nomeOriginal": "DE Black Knigh Helmet Closed",
+    "nomePtBr": "Elmo Preto Fechado Knigh",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "02981f",
+    "descriptor": "2981f:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnighHelmetClosedNE",
+    "nomeOriginal": "DE Black Knigh Helmet Closed",
+    "nomePtBr": "Elmo Preto Fechado Knigh",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "02adc2",
+    "descriptor": "2adc2:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightArmlet",
+    "nomeOriginal": "DE Black Knight Armlets",
+    "nomePtBr": "DE Black Knight Armlets",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "02adc3",
+    "descriptor": "2adc3:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BlackKnightArmletNE",
+    "nomeOriginal": "DE Black Knight Armlets",
+    "nomePtBr": "DE Black Knight Armlets",
+    "motivo": "conjunto_black_knight_preto_knight"
+  },
+  {
+    "localFormId": "02be09",
+    "descriptor": "2be09:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_RegisGlovesArmor",
+    "nomeOriginal": "DE Regis Gloves",
+    "nomePtBr": "DE Regis Luvas",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02be0a",
+    "descriptor": "2be0a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_RegisRobeArmor",
+    "nomeOriginal": "DE Regis Robe",
+    "nomePtBr": "Túnica Regis",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02be0b",
+    "descriptor": "2be0b:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_RegisShoesArmor",
+    "nomeOriginal": "DE Regis Shoes",
+    "nomePtBr": "DE Regis Sapatos",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3ac",
+    "descriptor": "2d3ac:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Olgierd_RobeArmor",
+    "nomeOriginal": "DE Olgierd Robe Armor",
+    "nomePtBr": "Túnica Olgierd (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3af",
+    "descriptor": "2d3af:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Olgierd_bootsArmor",
+    "nomeOriginal": "DE Olgierd Boots Armor",
+    "nomePtBr": "Botas Olgierd (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3b2",
+    "descriptor": "2d3b2:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Olgierd_RingsArmor",
+    "nomeOriginal": "DE Olgierd Rings Armor",
+    "nomePtBr": "Anéis Olgierd (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3b8",
+    "descriptor": "2d3b8:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_RobeArmor",
+    "nomeOriginal": "DE Ornate Robe Armor",
+    "nomePtBr": "Túnica Ornamentada (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3bc",
+    "descriptor": "2d3bc:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_bootsArmor",
+    "nomeOriginal": "DE Ornate Boots Armor",
+    "nomePtBr": "Botas Ornamentadas (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3bf",
+    "descriptor": "2d3bf:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_RingsArmor",
+    "nomeOriginal": "DE Ornate Rings Armor",
+    "nomePtBr": "Anéis Ornamentados (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3c2",
+    "descriptor": "2d3c2:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Vlodimir_RobeArmor",
+    "nomeOriginal": "DE Vlodimir Robe Armor",
+    "nomePtBr": "Túnica Vlodimir (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3c4",
+    "descriptor": "2d3c4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Vlodimir_bootsArmor",
+    "nomeOriginal": "DE Vlodimir Boots Armor",
+    "nomePtBr": "Botas Vlodimir (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d3c6",
+    "descriptor": "2d3c6:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Vlodimir_RingsArmor",
+    "nomeOriginal": "DE Vlodimir Rings Armor",
+    "nomePtBr": "Anéis Vlodimir (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d989",
+    "descriptor": "2d989:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Avallach_Mask_Bronze_Armor",
+    "nomeOriginal": "DE Avallach Mask Bronze Armor",
+    "nomePtBr": "Máscara Avallach Bronze (Armadura)",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "02d98b",
+    "descriptor": "2d98b:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Avallach_Mask_Ebony_Armor",
+    "nomeOriginal": "DE Avallach Mask Ebony Armor",
+    "nomePtBr": "Máscara de Ébano Avallach (Armadura)",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "02d98e",
+    "descriptor": "2d98e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Avallach_Mask_Gold_Armor",
+    "nomeOriginal": "DE Avallach Mask Gold Armor",
+    "nomePtBr": "Máscara Dourada Avallach (Armadura)",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "02d98f",
+    "descriptor": "2d98f:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Avallach_Mask_silver_ArmorNE",
+    "nomeOriginal": "DE Avallach Mask Silver Armor",
+    "nomePtBr": "Máscara Prateada Avallach (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d990",
+    "descriptor": "2d990:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Avallach_Mask_silver_Armor",
+    "nomeOriginal": "DE Avallach Mask Silver Armor",
+    "nomePtBr": "Máscara Prateada Avallach (Armadura)",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "02d991",
+    "descriptor": "2d991:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_AvallachGlovesArmorNE",
+    "nomeOriginal": "DE Avallach Gloves Armor",
+    "nomePtBr": "Luvas Avallach (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d994",
+    "descriptor": "2d994:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_AvallachHood_Armor",
+    "nomeOriginal": "DE Avallach Hood Armor",
+    "nomePtBr": "Capuz Avallach (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d995",
+    "descriptor": "2d995:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_AvallachShawllNE_Armor",
+    "nomeOriginal": "DE Avallach Shawll Armor",
+    "nomePtBr": "Xale Avallach (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02d997",
+    "descriptor": "2d997:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_AvallachRobeNE_Armor",
+    "nomeOriginal": "DE Avallach Robe Armor",
+    "nomePtBr": "Túnica Avallach (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02e4d8",
+    "descriptor": "2e4d8:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_AvallachGlovesArmorENCH",
+    "nomeOriginal": "DE Avallach Gloves Armor",
+    "nomePtBr": "Luvas Avallach (Armadura)",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "02e4d9",
+    "descriptor": "2e4d9:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_AvallachGlovesBlackArmorENCH",
+    "nomeOriginal": "DE Avallach Gloves Black Armor",
+    "nomePtBr": "Luvas Pretas Avallach (Armadura)",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "02e6e6",
+    "descriptor": "2e6e6:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBrooch",
+    "nomeOriginal": "DE Cape Green",
+    "nomePtBr": "DE Cabo Verde",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02efa8",
+    "descriptor": "2efa8:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_Hood_armor",
+    "nomeOriginal": "DE Ornate Hood Armor",
+    "nomePtBr": "Capuz Ornamentado (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02efac",
+    "descriptor": "2efac:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Olgierd_Hood_armor",
+    "nomeOriginal": "DE Olgierd Hood Armor",
+    "nomePtBr": "Capuz Olgierd (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02efb0",
+    "descriptor": "2efb0:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Vlodimir_Hood_armor",
+    "nomeOriginal": "DE Vlodimir Hood Armor",
+    "nomePtBr": "Capuz Vlodimir (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02f1b2",
+    "descriptor": "2f1b2:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBroochBlack",
+    "nomeOriginal": "DE Cape Black",
+    "nomePtBr": "DE Cabo Negro",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02f1b4",
+    "descriptor": "2f1b4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBroochBlue",
+    "nomeOriginal": "DE Cape Blue",
+    "nomePtBr": "DE Cabo Azul",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "02f1b6",
+    "descriptor": "2f1b6:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBroochWine",
+    "nomeOriginal": "DE Cape Wine",
+    "nomePtBr": "DE Cape Vinho",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0320b6",
+    "descriptor": "320b6:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Lingerie_White_armor",
+    "nomeOriginal": "DE Lingerie Set White Armor",
+    "nomePtBr": "Lingerie Branca Set (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0320b7",
+    "descriptor": "320b7:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Lingerie_black_armor",
+    "nomeOriginal": "DE Lingerie Set Black Armor",
+    "nomePtBr": "Lingerie Preta Set (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0327a1",
+    "descriptor": "327a1:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_MercenaryArmor",
+    "nomeOriginal": "DE Mercenary Armor",
+    "nomePtBr": "Armadura Mercenária DE",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "0327a3",
+    "descriptor": "327a3:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_MercenaryBoots",
+    "nomeOriginal": "DE Mercenary Boots",
+    "nomePtBr": "Botas Mercenárias DE",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "0327a5",
+    "descriptor": "327a5:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_MercenaryGauntlets",
+    "nomeOriginal": "DE Mercenary Gauntlets",
+    "nomePtBr": "Manoplas de Mercenário",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "0327a7",
+    "descriptor": "327a7:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_MercenaryCloak",
+    "nomeOriginal": "De Mercenary Cloak",
+    "nomePtBr": "Manto de Mercenário",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "032b8f",
+    "descriptor": "32b8f:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_boots_blackArmor",
+    "nomeOriginal": "DE Ornate Boots Black Armor",
+    "nomePtBr": "Botas Ornamentadas Pretas (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "032b92",
+    "descriptor": "32b92:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_Hood_black_armor",
+    "nomeOriginal": "DE Ornate Hood Black Armor",
+    "nomePtBr": "Capuz Ornamentado Preto (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "032b95",
+    "descriptor": "32b95:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_Robe_black_Armor",
+    "nomeOriginal": "DE Ornate Robe Black Armor",
+    "nomePtBr": "Túnica Ornamentada Preta (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03367d",
+    "descriptor": "3367d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Regis_hood_Armor_AA",
+    "nomeOriginal": "DE Regis Hood",
+    "nomePtBr": "Capuz Regis",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "033682",
+    "descriptor": "33682:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dettlaff_Hood",
+    "nomeOriginal": "DE +Dettlaff van der Eretein Hood+",
+    "nomePtBr": "Capuz Dettlaff van der Eretein",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "033686",
+    "descriptor": "33686:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Olgierd_Gloves_Armor",
+    "nomeOriginal": "DE Olgierd Gloves Armor",
+    "nomePtBr": "Luvas Olgierd (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "033687",
+    "descriptor": "33687:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_Gloves_Armor",
+    "nomeOriginal": "DE Ornate Gloves Armor",
+    "nomePtBr": "Luvas Ornamentadas (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "033688",
+    "descriptor": "33688:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Vlodimir_Gloves_Armor",
+    "nomeOriginal": "DE Vlodimir Gloves Armor",
+    "nomePtBr": "Luvas Vlodimir (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "033c1f",
+    "descriptor": "33c1f:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Ornate_BlackGloves_Armor",
+    "nomeOriginal": "DE Ornate Gloves Black Armor",
+    "nomePtBr": "Luvas Ornamentadas Pretas (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "034c4e",
+    "descriptor": "34c4e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Rings_gold_Armor",
+    "nomeOriginal": "DE Dandelion Rings Gold Armor",
+    "nomePtBr": "Anéis Dourados Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "034c52",
+    "descriptor": "34c52:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_gold_hair_blond_AR",
+    "nomeOriginal": "DE Dandelion Gold Hat Hair Blonde Armor",
+    "nomePtBr": "Chapéu Dourado com Cabelo Dandelion Blonde (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "034c55",
+    "descriptor": "34c55:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_boots_brownArmor",
+    "nomeOriginal": "DE Dandelion Shoes Brown Armor",
+    "nomePtBr": "Sapatos Marrons Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "034c58",
+    "descriptor": "34c58:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_outfit_BlueGoldArmor",
+    "nomeOriginal": "DE Dandelion Outfit Blue Gold Armor",
+    "nomePtBr": "Traje Azul Dourado Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "034c5b",
+    "descriptor": "34c5b:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_ornament_Armor",
+    "nomeOriginal": "DE Dandelion Gold Ornament Armor",
+    "nomePtBr": "Ornamento Dourado Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "034c70",
+    "descriptor": "34c70:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_gold_hair_black_Armor",
+    "nomeOriginal": "DE Dandelion Gold Hat Hair Black Armor",
+    "nomePtBr": "Chapéu Dourado com Cabelo Preto Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "034c74",
+    "descriptor": "34c74:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_gold_hair_red_AR",
+    "nomeOriginal": "DE Dandelion Gold Hat Hair Red Armor",
+    "nomePtBr": "Chapéu Dourado com Cabelo Vermelho Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "034c78",
+    "descriptor": "34c78:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_gold_hair_W_Armor",
+    "nomeOriginal": "DE Dandelion Gold Hat Hair White Armor",
+    "nomePtBr": "Chapéu Dourado com Cabelo Branco Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0351de",
+    "descriptor": "351de:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_boots_blackArmor",
+    "nomeOriginal": "DE Dandelion Shoes Black Armor",
+    "nomePtBr": "Sapatos Pretos Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0351e1",
+    "descriptor": "351e1:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_outfit_PuroleSilverArmor",
+    "nomeOriginal": "DE Dandelion Outfit PurpleSilver Armor",
+    "nomePtBr": "Traje Dandelion PurpleSilver (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0351e4",
+    "descriptor": "351e4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_outfit_GreenArmor",
+    "nomeOriginal": "DE Dandelion Outfit Green Armor",
+    "nomePtBr": "Traje Verde Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0351f6",
+    "descriptor": "351f6:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_ornament_S_Armor",
+    "nomeOriginal": "DE Dandelion Silver Ornament Armor",
+    "nomePtBr": "Ornamento Prateado Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0351f8",
+    "descriptor": "351f8:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Rings_S_Armor",
+    "nomeOriginal": "DE Dandelion Rings Silver Armor",
+    "nomePtBr": "Anéis Prateados Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0367b7",
+    "descriptor": "367b7:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Priscilla_shoes_Armor",
+    "nomeOriginal": "DE Priscilla Shoes Armor",
+    "nomePtBr": "Sapatos Priscilla (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0367ba",
+    "descriptor": "367ba:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Priscilla_Hat_blonde_Armor",
+    "nomeOriginal": "DE Priscilla Hat BlondeHair Armor",
+    "nomePtBr": "Chapéu Priscilla BlondeHair (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0367bd",
+    "descriptor": "367bd:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Priscilla_outfit_Armor",
+    "nomeOriginal": "DE Priscilla Armor",
+    "nomePtBr": "DE Priscilla Armadura",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0367c0",
+    "descriptor": "367c0:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Priscilla_scroll_Armor",
+    "nomeOriginal": "DE Priscilla Scroll Armor",
+    "nomePtBr": "Pergaminho Priscilla (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0367c7",
+    "descriptor": "367c7:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Priscilla_Hat_brown_Armor",
+    "nomeOriginal": "DE Priscilla Hat BrownHair Armor",
+    "nomePtBr": "Chapéu Priscilla BrownHair (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0367ca",
+    "descriptor": "367ca:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Priscilla_Hat_white_Armor",
+    "nomeOriginal": "DE Priscilla Hat WhiteHair Armor",
+    "nomePtBr": "Chapéu Priscilla WhiteHair (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0367cd",
+    "descriptor": "367cd:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Priscilla_Hat_black_Armor",
+    "nomeOriginal": "DE Priscilla Hat BlackHair Armor",
+    "nomePtBr": "Chapéu Priscilla BlackHair (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0367d0",
+    "descriptor": "367d0:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Priscilla_Hat_red_Armor",
+    "nomeOriginal": "DE Priscilla Hat RedHair Armor",
+    "nomePtBr": "Chapéu Priscilla RedHair (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "037816",
+    "descriptor": "37816:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Syanna_Hair_blonde_Armor",
+    "nomeOriginal": "DE Syanna Hair Blonde Armor",
+    "nomePtBr": "Cabelo Syanna Blonde (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03781d",
+    "descriptor": "3781d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Syanna_outfit_Armor",
+    "nomeOriginal": "DE Syanna  Armor",
+    "nomePtBr": "DE Syanna Armadura",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "037820",
+    "descriptor": "37820:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Syanna_boots_Armor",
+    "nomeOriginal": "DE Syanna Boots Armor",
+    "nomePtBr": "Botas Syanna (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "037823",
+    "descriptor": "37823:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Syanna_Gauntlets_Armor",
+    "nomeOriginal": "DE Syanna Gauntlets Armor",
+    "nomePtBr": "Manoplas Syanna (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03782a",
+    "descriptor": "3782a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Syanna_HairBlack_Armor",
+    "nomeOriginal": "DE Syanna Hair Black Armor",
+    "nomePtBr": "Cabelo Preto Syanna (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "038328",
+    "descriptor": "38328:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Syanna_HairRed_Armor",
+    "nomeOriginal": "DE Syanna Hair Red Armor",
+    "nomePtBr": "Cabelo Vermelho Syanna (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03832b",
+    "descriptor": "3832b:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Syanna_HairWhite_Armor",
+    "nomeOriginal": "DE Syanna Hair White Armor",
+    "nomePtBr": "Cabelo Branco Syanna (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "038e13",
+    "descriptor": "38e13:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_CloakLonghairBlonde",
+    "nomeOriginal": "DE SilentMist Cloak LongHairBlonde",
+    "nomePtBr": "Capa SilentMist LongHairBlonde",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "03937a",
+    "descriptor": "3937a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_CloakLonghairBlack",
+    "nomeOriginal": "DE SilentMist Cloak LongHairBlack",
+    "nomePtBr": "Capa SilentMist LongHairBlack",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "03937c",
+    "descriptor": "3937c:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_CloakLonghairRed",
+    "nomeOriginal": "DE SilentMist Cloak LongHairRed",
+    "nomePtBr": "Capa SilentMist LongHairRed",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "03937e",
+    "descriptor": "3937e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_SM_CloakLonghairWhite",
+    "nomeOriginal": "DE SilentMist Cloak LongHairWhite",
+    "nomePtBr": "Capa SilentMist LongHairWhite",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "0393ae",
+    "descriptor": "393ae:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_black_hair_black_Armor",
+    "nomeOriginal": "DE Dandelion Black Hat Hair Black Armor",
+    "nomePtBr": "Chapéu Preto com Cabelo Preto Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0393af",
+    "descriptor": "393af:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_black_hair_blonde_Armor",
+    "nomeOriginal": "DE Dandelion Black Hat Hair Blonde Armor",
+    "nomePtBr": "Chapéu Preto com Cabelo Dandelion Blonde (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0393b0",
+    "descriptor": "393b0:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_black_hair_red_Armor",
+    "nomeOriginal": "DE Dandelion Black Hat Hair Red Armor",
+    "nomePtBr": "Chapéu Preto com Cabelo Vermelho Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0393b1",
+    "descriptor": "393b1:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_black_hair_white_Armor",
+    "nomeOriginal": "DE Dandelion Black Hat Hair White Armor",
+    "nomePtBr": "Chapéu Preto com Cabelo Branco Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0393b2",
+    "descriptor": "393b2:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_green_hair_black_Armor",
+    "nomeOriginal": "DE Dandelion Green Hat Hair Black Armor",
+    "nomePtBr": "Chapéu Verde com Cabelo Preto Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0393b3",
+    "descriptor": "393b3:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_green_hair_blonde_Armor",
+    "nomeOriginal": "DE Dandelion Green Hat Hair Blonde Armor",
+    "nomePtBr": "Chapéu Verde com Cabelo Dandelion Blonde (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0393b4",
+    "descriptor": "393b4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_green_hair_red_Armor",
+    "nomeOriginal": "DE Dandelion Green Hat Hair Red Armor",
+    "nomePtBr": "Chapéu Verde com Cabelo Vermelho Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0393b5",
+    "descriptor": "393b5:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Dandelion_Hat_green_hair_white_Armor",
+    "nomeOriginal": "DE Dandelion Green Hat Hair White Armor",
+    "nomePtBr": "Chapéu Verde com Cabelo Branco Dandelion (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03992a",
+    "descriptor": "3992a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_outfit_Armor",
+    "nomeOriginal": "DE Cowboy Armor",
+    "nomePtBr": "Armadura de Cowboy",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "03992d",
+    "descriptor": "3992d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_boots_Armor",
+    "nomeOriginal": "DE Cowboy Boots Armor",
+    "nomePtBr": "Botas Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "039930",
+    "descriptor": "39930:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_Gloves_Armor",
+    "nomeOriginal": "DE Cowboy Gloves Armor",
+    "nomePtBr": "Luvas Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "039933",
+    "descriptor": "39933:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_Legstrap_Armor",
+    "nomeOriginal": "DE Cowboy Legstrap Armor",
+    "nomePtBr": "Cinta de Perna Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "039939",
+    "descriptor": "39939:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_choker_Armor",
+    "nomeOriginal": "DE Cowboy Choker Armor",
+    "nomePtBr": "Gargantilha Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "03993c",
+    "descriptor": "3993c:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_armlets_Armor",
+    "nomeOriginal": "DE Cowboy Armlets Armor",
+    "nomePtBr": "Braceletes Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "03b3ec",
+    "descriptor": "3b3ec:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_FrejaSteelBoots",
+    "nomeOriginal": "DE Freja Steel Boots",
+    "nomePtBr": "Botas de Aço Freja",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "03b3f2",
+    "descriptor": "3b3f2:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_FrejaSteelArmlets",
+    "nomeOriginal": "DE Freja Steel Armlets",
+    "nomePtBr": "Braceletes de Aço Freja",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "03b3fb",
+    "descriptor": "3b3fb:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_FrejaSteelHelmet",
+    "nomeOriginal": "DE Freja Steel Helmet",
+    "nomePtBr": "Elmo de Aço Freja",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "03ba3b",
+    "descriptor": "3ba3b:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBrooch_BlueFlower",
+    "nomeOriginal": "DE Cape Blue Flower",
+    "nomePtBr": "DE Cape Blue Flower",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03ba3e",
+    "descriptor": "3ba3e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBrooch_RedFlower",
+    "nomeOriginal": "DE Cape Red Flower",
+    "nomePtBr": "DE Cape Red Flower",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03ba41",
+    "descriptor": "3ba41:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBrooch_lavender",
+    "nomeOriginal": "DE Cape Lavendel",
+    "nomePtBr": "DE Cabo Lavende",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03ba44",
+    "descriptor": "3ba44:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBroochHeather",
+    "nomeOriginal": "DE Cape Heather",
+    "nomePtBr": "DE Cape Heather",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03ba48",
+    "descriptor": "3ba48:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBroochGold",
+    "nomeOriginal": "DE Cape Gold",
+    "nomePtBr": "DE Cape Ouro",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03ba56",
+    "descriptor": "3ba56:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBrooch_SilverFlower",
+    "nomeOriginal": "DE Cape Silver Flower",
+    "nomePtBr": "DE Cape Silver Flower",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03bfc3",
+    "descriptor": "3bfc3:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_Hat_cowboy_Armor",
+    "nomeOriginal": "DE Cowboy Hat Armor",
+    "nomePtBr": "Chapéu Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "03cff4",
+    "descriptor": "3cff4:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_scarf_Armor",
+    "nomeOriginal": "DE Cowboy Scarf Red Armor",
+    "nomePtBr": "Lenço Vermelho Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "03d563",
+    "descriptor": "3d563:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Geel_HoodWhite_armor",
+    "nomeOriginal": "DE Geel Hood Armor",
+    "nomePtBr": "Capuz Geel (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03d564",
+    "descriptor": "3d564:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_GeelsGloves_armor",
+    "nomeOriginal": "DE Geels Gloves Armor",
+    "nomePtBr": "Luvas Geels (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03d565",
+    "descriptor": "3d565:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_GeelShawllWhite_armor",
+    "nomeOriginal": "DE Geels Shawll Armor",
+    "nomePtBr": "Xale Geels (Armadura)",
+    "motivo": "variante_encantada_duplicada"
+  },
+  {
+    "localFormId": "03d56a",
+    "descriptor": "3d56a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_GeelsRobeArmor",
+    "nomeOriginal": "DE Geels Robe Armor",
+    "nomePtBr": "Túnica Geels (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "03fb22",
+    "descriptor": "3fb22:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_CapeBroochWhite",
+    "nomeOriginal": "DE Cape White",
+    "nomePtBr": "DE Cabo Branco",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "04008a",
+    "descriptor": "4008a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_chaps_Armor",
+    "nomeOriginal": "DE Cowboy Chaps Armor",
+    "nomePtBr": "Perneiras Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "0405f7",
+    "descriptor": "405f7:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_scarf_blue_Armor",
+    "nomeOriginal": "DE Cowboy Scarf Blue Armor",
+    "nomePtBr": "Lenço Azul Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "0405fb",
+    "descriptor": "405fb:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_scarf_black_Armor",
+    "nomeOriginal": "DE Cowboy Scarf Black Armor",
+    "nomePtBr": "Lenço Preto Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "0405ff",
+    "descriptor": "405ff:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_scarf_white_Armor",
+    "nomeOriginal": "DE Cowboy Scarf White Armor",
+    "nomePtBr": "Lenço Branco Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "040603",
+    "descriptor": "40603:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_scarf_purple_Armor",
+    "nomeOriginal": "DE Cowboy Scarf Purple Armor",
+    "nomePtBr": "Lenço Roxo Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "040608",
+    "descriptor": "40608:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_scarf_green_Armor",
+    "nomeOriginal": "DE Cowboy Scarf Green Armor",
+    "nomePtBr": "Lenço Verde Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "040b7a",
+    "descriptor": "40b7a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_FeatherHelmet_Armor",
+    "nomeOriginal": "DE Peacock Helmet Armor",
+    "nomePtBr": "Elmo Peacock (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "0410f9",
+    "descriptor": "410f9:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_chaps_brown_Armor",
+    "nomeOriginal": "DE Cowboy Chaps Brown Armor",
+    "nomePtBr": "Perneiras Marrons Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "0410fe",
+    "descriptor": "410fe:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Alexis_Hat_cowboy_brown_Armor",
+    "nomeOriginal": "DE Cowboy Hat Brown Armor",
+    "nomePtBr": "Chapéu Marrom Cowboy (Armadura)",
+    "motivo": "conjunto_cowboy_exceto_cabelos"
+  },
+  {
+    "localFormId": "041667",
+    "descriptor": "41667:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Peacock_sleeves_Armor",
+    "nomeOriginal": "DE Peacock Sleeves Armor",
+    "nomePtBr": "Mangas Peacock (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "04166a",
+    "descriptor": "4166a:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Peacock_sandals_Armor",
+    "nomeOriginal": "DE Peacock Sandals Armor",
+    "nomePtBr": "Sandálias Peacock (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "04166d",
+    "descriptor": "4166d:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Peacock_Gloves_Armor",
+    "nomeOriginal": "DE Peacock Gloves Armor",
+    "nomePtBr": "Luvas Peacock (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "041671",
+    "descriptor": "41671:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Peacock_robe_Armor",
+    "nomeOriginal": "DE Peacock Robe Armor",
+    "nomePtBr": "Túnica Peacock (Armadura)",
+    "motivo": "variante_armor_com_versao_cloth_identica"
+  },
+  {
+    "localFormId": "04ba3c",
+    "descriptor": "4ba3c:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Atmoran_armor_gold",
+    "nomeOriginal": "DE Atmoran Armor Ebony",
+    "nomePtBr": "Armadura de Ébano Atmoran",
+    "motivo": "conjunto_ebano_atmoran"
+  },
+  {
+    "localFormId": "04ba3e",
+    "descriptor": "4ba3e:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Atmoran_boots_gold",
+    "nomeOriginal": "DE Atmoran Boots Ebony",
+    "nomePtBr": "Botas de Ébano Atmoran",
+    "motivo": "conjunto_ebano_atmoran"
+  },
+  {
+    "localFormId": "04ba40",
+    "descriptor": "4ba40:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Atmoran_Gauntlets_gold",
+    "nomeOriginal": "DE Atmoran Gauntlets Ebony",
+    "nomePtBr": "Manoplas de Ébano Atmoran",
+    "motivo": "conjunto_ebano_atmoran"
+  },
+  {
+    "localFormId": "04ba46",
+    "descriptor": "4ba46:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_Atmoran_helmet_gold",
+    "nomeOriginal": "DE Atmoran Helmet Ebony",
+    "nomePtBr": "Elmo de Ébano Atmoran",
+    "motivo": "conjunto_ebano_atmoran"
+  },
+  {
+    "localFormId": "0546b0",
+    "descriptor": "546b0:Apachii_DivineEleganceStore.esm",
+    "editorId": "000_DE_BloddrayneHelmet_BR",
+    "nomeOriginal": "DE Bloodrayne Hair BlackRed Helmet",
+    "nomePtBr": "Cabelo com Elmo Bloodrayne BlackRed",
+    "motivo": "conjunto_bloodrayne"
+  }
+]
